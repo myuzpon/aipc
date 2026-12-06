@@ -11,6 +11,11 @@ Muse（AI エージェント）に使わせるための専用 PC「AIPC」を、
 [strata-dual-gpu.md](strata-dual-gpu.md) に、再現手順を [build-recipe.md](build-recipe.md) に、
 他機と比較するための実測数字を [benchmarks.md](benchmarks.md) に置く。
 
+続編として、**Strata 最新版 0.2.28 を gfx900 向けにビルドし、Qwen4-35B-A3B の
+公式パックを Vega で生成するところまで**到達した。速度は実用域ではないが、
+生成の正しさは確認済み。パッチ内容と結果は
+[strata-qwen4-028.md](strata-qwen4-028.md) に記録する。
+
 ## ハードウェア
 
 | 項目 | 内容 |
