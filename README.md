@@ -8,7 +8,8 @@ Muse（AI エージェント）に使わせるための専用 PC「AIPC」を、
 最終的には動作した**。決め手は、実績のある MI25 構成の完全なレシピ（環境変数スイッチ群を含む）を
 適用したうえで、**グラフィックボードの挿し位置を入れ替えた**ことだった。
 動いたもの・落ちたものの全パターンを
-[strata-dual-gpu.md](strata-dual-gpu.md) に、再現手順を [build-recipe.md](build-recipe.md) に置く。
+[strata-dual-gpu.md](strata-dual-gpu.md) に、再現手順を [build-recipe.md](build-recipe.md) に、
+他機と比較するための実測数字を [benchmarks.md](benchmarks.md) に置く。
 
 ## ハードウェア
 
